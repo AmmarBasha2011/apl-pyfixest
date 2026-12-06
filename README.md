@@ -24,7 +24,7 @@ pip install pyfixest
 
 ## الكلمات اللي بتضيفها
 
-**296 عنصراً عربياً** (الدوال: 283، الثوابت: 13).
+**294 عنصراً عربياً** (الدوال: 281، الثوابت: 13).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -115,8 +115,6 @@ pip install pyfixest
 | `بيفيكسيست_يرورس_يمبتي_يستيماتيون_عينة_خطأ` | `pyfixest.errors.EmptyEstimationSampleError` | دالة |
 | `بيفيكسيست_يرورس_يندوج_فارس_اس_كوفارس_خطأ` | `pyfixest.errors.EndogVarsAsCovarsError` | دالة |
 | `بيفيكسيست_يرورس_ينسترومينتس_اس_كوفارس_خطأ` | `pyfixest.errors.InstrumentsAsCovarsError` | دالة |
-| `بيفيكسيست_يستيماتيون_إعداد_كوانتيل_بروسيس` | `pyfixest.estimation.config.QuantileProcess` | دالة |
-| `بيفيكسيست_يستيماتيون_إعداد_يستيماتيون_إعداد` | `pyfixest.estimation.config.EstimationConfig` | دالة |
 | `بيفيكسيست_يستيماتيون_بروتوكولس_فيتيد_موديل` | `pyfixest.estimation.protocols.FittedModel` | دالة |
 | `بيفيكسيست_يستيماتيون_بروتوكولس_فيتيد_موديل_بريبار_موديل_ماتريكس` | `pyfixest.estimation.protocols.FittedModel.prepare_model_matrix` | دالة |
 | `بيفيكسيست_يستيماتيون_بروتوكولس_فيتيد_موديل_جلب_فيت` | `pyfixest.estimation.protocols.FittedModel.get_fit` | دالة |
