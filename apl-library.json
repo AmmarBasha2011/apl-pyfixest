@@ -1,0 +1,20 @@
+{
+  "name": "pyfixest",
+  "package": "pyfixest",
+  "version": "1.0.0",
+  "title": "مكتبة pyfixest — مكتبة pyfixest للغة APL للغة APL",
+  "description": "مكتبة pyfixest للغة APL. كلمات عربية للغة APL تلف حزمة pyfixest.",
+  "entry": "pyfixest_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyfixest"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyfixest"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyfixest"
+}
